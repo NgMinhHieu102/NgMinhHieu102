@@ -114,21 +114,27 @@ A Youth Union chatbot project, exploring conversational applications alongside m
 
 **Frontend**
 
-[![Frontend: React, TypeScript, JavaScript, Vite, HTML, CSS](https://skillicons.dev/icons?i=react,ts,js,vite,html,css&perline=6)](https://skillicons.dev)
+[![Frontend: Next.js, React, TypeScript, JavaScript, Tailwind CSS, Vite, HTML, CSS](https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,vite,html,css&perline=8)](https://skillicons.dev)
 
 **Backend & Languages**
 
-[![Backend and languages: Node.js, C#, Python, PHP, Java](https://skillicons.dev/icons?i=nodejs,cs,python,php,java&perline=7)](https://skillicons.dev)
+[![Backend and languages: NestJS, Node.js, .NET, C#, Express, PHP, Python, Java](https://skillicons.dev/icons?i=nestjs,nodejs,dotnet,cs,express,php,python,java&perline=8)](https://skillicons.dev)
 
-**Tools & Design**
+**Databases**
 
-[![Tools and design: Git, GitHub, VS Code, Figma](https://skillicons.dev/icons?i=git,github,vscode,figma&perline=7)](https://skillicons.dev)
+[![Databases: PostgreSQL, MongoDB, MySQL](https://skillicons.dev/icons?i=postgres,mongodb,mysql&perline=8)](https://skillicons.dev)
+
+`T-SQL`
+
+**Tools & Infrastructure**
+
+[![Tools and infrastructure: Docker, Git, GitHub, GitHub Actions, Vercel, VS Code, Figma](https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,vscode,figma&perline=7)](https://skillicons.dev)
 
 **Currently Learning**
 
-[![Currently learning: React and Node.js](https://skillicons.dev/icons?i=react,nodejs&perline=2)](https://skillicons.dev)
+[![Currently learning: Java, Spring, React, Node.js](https://skillicons.dev/icons?i=java,spring,react,nodejs&perline=4)](https://skillicons.dev)
 
-Deepening my full stack development skills with React and Node.js.
+Exploring Java and Spring while continuing to develop my full stack skills with React and Node.js.
 
 <br/>
 
