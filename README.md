@@ -6,7 +6,6 @@
 
 <div align="center">
 
-[![ViniSoft](https://img.shields.io/badge/ViniSoft-378ADD?style=flat-square&logo=googlechrome&logoColor=white)](https://www.vinisoft.tech/)
 [![GitHub](https://img.shields.io/badge/@NgMinhHieu102-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NgMinhHieu102)
 [![Email](https://img.shields.io/badge/nguyenminhhieu06878%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nguyenminhhieu06878@gmail.com)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/nguyen.minh.hieu.430686/)
@@ -20,9 +19,9 @@
 
 ## `whoami`
 
-Hi, I’m **Nguyễn Minh Hiếu**, a **Full Stack Developer** based in **Ho Chi Minh City, Vietnam**, and the person behind **[ViniSoft](https://www.vinisoft.tech/)** — my digital product brand.
+Hi, I’m **Nguyễn Minh Hiếu**, a **Full Stack Developer** based in **Ho Chi Minh City, Vietnam**.
 
-Through ViniSoft, I help businesses turn ideas into websites, applications, and AI-powered workflows. My approach brings together brand identity, user experience, and engineering to create products that look polished, work reliably, and support everyday business needs.
+I build websites, applications, and AI-powered workflows that turn ideas into practical digital products. My approach brings together user experience, thoughtful design, and engineering to create products that look polished, work reliably, and support real business needs.
 
 I work with **TypeScript, JavaScript, React, and Node.js**, connecting frontend experiences with backend systems. This GitHub is where I share my development work, experiments, and ongoing learning.
 
@@ -42,19 +41,15 @@ I work with **TypeScript, JavaScript, React, and Node.js**, connecting frontend 
 
 ---
 
-## ViniSoft — Digital Product Studio
+## What I Build
 
-**[ViniSoft](https://www.vinisoft.tech/)** connects strategy, design, and development to help businesses build and improve digital products.
-
-| Focus | What we build |
+| Focus | Projects |
 |---|---|
-| Websites & Landing Pages | Brand websites and landing pages with clear messaging and purposeful user journeys |
-| Web & Mobile Applications | Applications and internal tools built around real business workflows |
+| Websites & Landing Pages | Websites and landing pages with clear messaging and purposeful user journeys |
+| Web Applications | Applications and internal tools built around real business workflows |
 | AI & Automation | Chatbots, AI integrations, and automation that reduce repetitive work |
 
-Our process starts with clear goals and scope, moves through design and development, and continues with testing, handover, and support.
-
-**[Explore ViniSoft →](https://www.vinisoft.tech/)**
+I start with clear goals and scope, then work through design, development, testing, and deployment to turn an idea into a working product.
 
 <br/>
 
@@ -171,9 +166,8 @@ Exploring Java and Spring while continuing to develop my full stack skills with 
 
 ## Get in Touch
 
-Have a website, application, or automation project in mind? Let’s discuss your goals and how ViniSoft can help bring them to life.
+Have a website, application, or automation project in mind? Let’s discuss your goals and how I can help bring them to life.
 
-- **Website:** [vinisoft.tech](https://www.vinisoft.tech/)
 - **Email:** [nguyenminhhieu06878@gmail.com](mailto:nguyenminhhieu06878@gmail.com)
 - **Zalo / Phone:** [0888898276](https://zalo.me/0888898276)
 - **Location:** Ho Chi Minh City, Vietnam.
