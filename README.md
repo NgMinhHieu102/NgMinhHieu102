@@ -152,15 +152,13 @@ Exploring Java and Spring while continuing to develop my full stack skills with 
 
 ---
 
-## Beyond the Code
+## What I Enjoy Building
 
-I enjoy the creative side of programming: turning a design into a working interface, experimenting with game ideas, and exploring what I can build with new tools.
+I enjoy building websites and web applications that support **digital transformation** — turning manual tasks and scattered information into practical, easy-to-use digital tools.
 
-- **What draws me in:** Web applications, games, and e-commerce projects.
-- **What I enjoy making:** Interfaces that bring Figma designs to life.
-- **What keeps me learning:** Trying new technologies and expanding my full stack skills through projects.
-
-There’s always another idea to try and something new to learn.
+- **Web Development:** Turning ideas and designs into responsive websites and interactive applications.
+- **Digital Transformation:** Exploring how web-based tools can simplify workflows, organize information, and make everyday work easier.
+- **Learning Through Projects:** Improving my full stack skills by building solutions to real-world problems.
 
 <br/>
 
