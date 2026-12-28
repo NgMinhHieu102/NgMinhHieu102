@@ -152,13 +152,16 @@ Exploring Java and Spring while continuing to develop my full stack skills with 
 
 ---
 
-## GitHub Analytics
+## How I Work
 
-<div align="center">
+I aim to keep each project grounded in a clear problem, a practical scope, and a product people can use.
 
-[![Languages used in Nguyễn Minh Hiếu’s repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=NgMinhHieu102&layout=compact&theme=tokyonight&hide_border=true&title_color=378ADD&langs_count=8)](https://github.com/NgMinhHieu102?tab=repositories)
-
-</div>
+| Step | Approach |
+|---|---|
+| **01 — Understand** | Clarify the goal, intended users, and requirements before defining the scope. |
+| **02 — Design** | Turn ideas into clear interfaces and map out how users move through the product. |
+| **03 — Build** | Connect frontend and backend systems, keeping the code organized and maintainable. |
+| **04 — Test & Improve** | Check key user flows, refine the experience, and improve the product through feedback. |
 
 <br/>
 
