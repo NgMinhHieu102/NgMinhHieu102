@@ -152,16 +152,15 @@ Exploring Java and Spring while continuing to develop my full stack skills with 
 
 ---
 
-## How I Work
+## Beyond the Code
 
-I aim to keep each project grounded in a clear problem, a practical scope, and a product people can use.
+I enjoy the creative side of programming: turning a design into a working interface, experimenting with game ideas, and exploring what I can build with new tools.
 
-| Step | Approach |
-|---|---|
-| **01 — Understand** | Clarify the goal, intended users, and requirements before defining the scope. |
-| **02 — Design** | Turn ideas into clear interfaces and map out how users move through the product. |
-| **03 — Build** | Connect frontend and backend systems, keeping the code organized and maintainable. |
-| **04 — Test & Improve** | Check key user flows, refine the experience, and improve the product through feedback. |
+- **What draws me in:** Web applications, games, and e-commerce projects.
+- **What I enjoy making:** Interfaces that bring Figma designs to life.
+- **What keeps me learning:** Trying new technologies and expanding my full stack skills through projects.
+
+There’s always another idea to try and something new to learn.
 
 <br/>
 
