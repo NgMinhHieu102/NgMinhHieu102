@@ -19,31 +19,31 @@
 
 ## `whoami`
 
-Xin chào, mình là **Nguyễn Minh Hiếu**, một lập trình viên định hướng **Full Stack Development**, hiện ở **Thành phố Hồ Chí Minh**.
+Hi, I’m **Nguyễn Minh Hiếu**, a developer focused on **Full Stack Development**, based in **Ho Chi Minh City, Vietnam**.
 
-Mình làm việc với **TypeScript, JavaScript, React và Node.js**, yêu thích xây dựng ứng dụng web, game và các sản phẩm thương mại điện tử. Mình cũng thích chuyển những ý tưởng và thiết kế **Figma** thành giao diện web có thể sử dụng thực tế.
+I work with **TypeScript, JavaScript, React, and Node.js**, and enjoy building web applications, games, and e-commerce projects. I also enjoy turning ideas and **Figma** designs into working web interfaces.
 
-GitHub này lưu lại các dự án và quá trình học hỏi của mình: từ website bán hàng, ứng dụng học tập đến phần mềm quản lý và chatbot.
+This GitHub profile documents my projects and learning journey, from online stores and learning applications to management software and chatbots.
 
 <br/>
 
 ---
 
-## Định hướng
+## Focus
 
 <div align="center">
 
-> Học qua từng dự án. Cải thiện qua từng lần xây dựng.
+> Learn through projects. Improve with every build.
 
 </div>
 
-Mình đang tiếp tục phát triển kỹ năng full stack, hoàn thiện giao diện và kết nối frontend với backend để xây dựng các ứng dụng hoàn chỉnh hơn.
+I’m continuing to develop my full stack skills, refine user interfaces, and connect frontend and backend systems to build more complete applications.
 
 <br/>
 
 ---
 
-## Dự án nổi bật
+## Featured Projects
 
 <table>
 <tr>
@@ -53,9 +53,9 @@ Mình đang tiếp tục phát triển kỹ năng full stack, hoàn thiện giao
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
-Dự án website bán trang sức.
+A jewelry e-commerce website project.
 
-[Xem mã nguồn →](https://github.com/NgMinhHieu102/ShopTrangSucDoji)
+[View source →](https://github.com/NgMinhHieu102/ShopTrangSucDoji)
 
 </td>
 <td width="50%" valign="top">
@@ -64,9 +64,9 @@ Dự án website bán trang sức.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-Dự án website cửa hàng thủy sản Tùng Anh.
+A website project for the Tùng Anh seafood store.
 
-[Xem mã nguồn →](https://github.com/NgMinhHieu102/ShopThuySanTungAnh)
+[View source →](https://github.com/NgMinhHieu102/ShopThuySanTungAnh)
 
 </td>
 </tr>
@@ -77,9 +77,9 @@ Dự án website cửa hàng thủy sản Tùng Anh.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-Dự án website thời trang Dchic.
+A fashion e-commerce website project for Dchic.
 
-[Xem mã nguồn →](https://github.com/NgMinhHieu102/ShopThoiTrangDchic)
+[View source →](https://github.com/NgMinhHieu102/ShopThoiTrangDchic)
 
 </td>
 <td width="50%" valign="top">
@@ -88,9 +88,9 @@ Dự án website thời trang Dchic.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-Dự án chatbot Đoàn Thanh niên.
+A Youth Union chatbot project.
 
-[Xem mã nguồn →](https://github.com/NgMinhHieu102/ChatBotDoanThanhNien)
+[View source →](https://github.com/NgMinhHieu102/ChatBotDoanThanhNien)
 
 </td>
 </tr>
@@ -98,7 +98,7 @@ Dự án chatbot Đoàn Thanh niên.
 
 <div align="center">
 
-[Khám phá thêm các repository của mình →](https://github.com/NgMinhHieu102?tab=repositories)
+[Explore more of my repositories →](https://github.com/NgMinhHieu102?tab=repositories)
 
 </div>
 
@@ -106,7 +106,7 @@ Dự án chatbot Đoàn Thanh niên.
 
 ---
 
-## Công nghệ & Công cụ
+## Tech Stack & Tools
 
 **Frontend**
 
@@ -116,11 +116,11 @@ Dự án chatbot Đoàn Thanh niên.
 
 [![Backend: Node.js](https://skillicons.dev/icons?i=nodejs)](https://skillicons.dev)
 
-**Công cụ**
+**Tools**
 
-[![Công cụ: Git, GitHub, VS Code, Figma](https://skillicons.dev/icons?i=git,github,vscode,figma&perline=4)](https://skillicons.dev)
+[![Tools: Git, GitHub, VS Code, Figma](https://skillicons.dev/icons?i=git,github,vscode,figma&perline=4)](https://skillicons.dev)
 
-**Những ngôn ngữ khác trong các repository của mình:** `C#` · `Python` · `PHP` · `Java` · `T-SQL`.
+**Other languages used in my repositories:** `C#` · `Python` · `PHP` · `Java` · `T-SQL`.
 
 <br/>
 
@@ -130,7 +130,7 @@ Dự án chatbot Đoàn Thanh niên.
 
 <div align="center">
 
-[![Ngôn ngữ trong các repository của Nguyễn Minh Hiếu](https://github-readme-stats.vercel.app/api/top-langs/?username=NgMinhHieu102&layout=compact&theme=tokyonight&hide_border=true&title_color=378ADD&langs_count=8)](https://github.com/NgMinhHieu102?tab=repositories)
+[![Languages used in Nguyễn Minh Hiếu’s repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=NgMinhHieu102&layout=compact&theme=tokyonight&hide_border=true&title_color=378ADD&langs_count=8)](https://github.com/NgMinhHieu102?tab=repositories)
 
 </div>
 
@@ -138,13 +138,13 @@ Dự án chatbot Đoàn Thanh niên.
 
 ---
 
-## Kết nối với mình
+## Get in Touch
 
-Bạn có thể liên hệ để trao đổi về lập trình, dự án hoặc ý tưởng sản phẩm.
+Feel free to reach out to discuss programming, projects, or product ideas.
 
 - **Email:** [nguyenminhhieu06878@gmail.com](mailto:nguyenminhhieu06878@gmail.com)
-- **Zalo / Điện thoại:** [0888898276](https://zalo.me/0888898276)
-- **Địa điểm:** Thành phố Hồ Chí Minh, Việt Nam.
+- **Zalo / Phone:** [0888898276](https://zalo.me/0888898276)
+- **Location:** Ho Chi Minh City, Vietnam.
 
 <div align="center">
 
