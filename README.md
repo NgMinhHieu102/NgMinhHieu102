@@ -49,48 +49,52 @@ I’m continuing to develop my full stack skills, refine user interfaces, and co
 <tr>
 <td width="50%" valign="top">
 
-### [ShopTrangSucDoji](https://github.com/NgMinhHieu102/ShopTrangSucDoji)
+### [DOJI Jewelry Store](https://github.com/NgMinhHieu102/ShopTrangSucDoji)
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Status](https://img.shields.io/badge/status-public-22C55E?style=flat-square)
+![Type](https://img.shields.io/badge/type-e--commerce-378ADD?style=flat-square)
 
-A jewelry e-commerce website project.
+A jewelry e-commerce website project, combining my interest in online retail with web development.
 
-[View source →](https://github.com/NgMinhHieu102/ShopTrangSucDoji)
+**Stack:** `PHP`
 
 </td>
 <td width="50%" valign="top">
 
-### [ShopThuySanTungAnh](https://github.com/NgMinhHieu102/ShopThuySanTungAnh)
+### [Tùng Anh Seafood Store](https://github.com/NgMinhHieu102/ShopThuySanTungAnh)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Status](https://img.shields.io/badge/status-public-22C55E?style=flat-square)
+![Type](https://img.shields.io/badge/type-e--commerce-378ADD?style=flat-square)
 
-A website project for the Tùng Anh seafood store.
+A website project for the Tùng Anh seafood store, exploring web development in the context of a retail business.
 
-[View source →](https://github.com/NgMinhHieu102/ShopThuySanTungAnh)
+**Stack:** `JavaScript`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [ShopThoiTrangDchic](https://github.com/NgMinhHieu102/ShopThoiTrangDchic)
+### [Dchic Fashion Store](https://github.com/NgMinhHieu102/ShopThoiTrangDchic)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Status](https://img.shields.io/badge/status-public-22C55E?style=flat-square)
+![Type](https://img.shields.io/badge/type-e--commerce-378ADD?style=flat-square)
 
-A fashion e-commerce website project for Dchic.
+A fashion e-commerce website project for Dchic, part of my work on online shopping applications.
 
-[View source →](https://github.com/NgMinhHieu102/ShopThoiTrangDchic)
+**Stack:** `JavaScript`
 
 </td>
 <td width="50%" valign="top">
 
-### [ChatBotDoanThanhNien](https://github.com/NgMinhHieu102/ChatBotDoanThanhNien)
+### [Youth Union Chatbot](https://github.com/NgMinhHieu102/ChatBotDoanThanhNien)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Status](https://img.shields.io/badge/status-public-22C55E?style=flat-square)
+![Type](https://img.shields.io/badge/type-chatbot-378ADD?style=flat-square)
 
-A Youth Union chatbot project.
+A Youth Union chatbot project, exploring conversational applications alongside my web development projects.
 
-[View source →](https://github.com/NgMinhHieu102/ChatBotDoanThanhNien)
+**Stack:** `JavaScript`
 
 </td>
 </tr>
@@ -106,21 +110,25 @@ A Youth Union chatbot project.
 
 ---
 
-## Tech Stack & Tools
+## Tech Stack
 
 **Frontend**
 
-[![Frontend: TypeScript, JavaScript, React, Vite, HTML, CSS](https://skillicons.dev/icons?i=ts,js,react,vite,html,css&perline=6)](https://skillicons.dev)
+[![Frontend: React, TypeScript, JavaScript, Vite, HTML, CSS](https://skillicons.dev/icons?i=react,ts,js,vite,html,css&perline=6)](https://skillicons.dev)
 
-**Backend**
+**Backend & Languages**
 
-[![Backend: Node.js](https://skillicons.dev/icons?i=nodejs)](https://skillicons.dev)
+[![Backend and languages: Node.js, C#, Python, PHP, Java](https://skillicons.dev/icons?i=nodejs,cs,python,php,java&perline=7)](https://skillicons.dev)
 
-**Tools**
+**Tools & Design**
 
-[![Tools: Git, GitHub, VS Code, Figma](https://skillicons.dev/icons?i=git,github,vscode,figma&perline=4)](https://skillicons.dev)
+[![Tools and design: Git, GitHub, VS Code, Figma](https://skillicons.dev/icons?i=git,github,vscode,figma&perline=7)](https://skillicons.dev)
 
-**Other languages used in my repositories:** `C#` · `Python` · `PHP` · `Java` · `T-SQL`.
+**Currently Learning**
+
+[![Currently learning: React and Node.js](https://skillicons.dev/icons?i=react,nodejs&perline=2)](https://skillicons.dev)
+
+Deepening my full stack development skills with React and Node.js.
 
 <br/>
 
