@@ -21,7 +21,7 @@
 
 Hi, I’m **Nguyễn Minh Hiếu**, a **Full Stack Developer** based in **Ho Chi Minh City, Vietnam**.
 
-I build websites, applications, and AI-powered workflows that turn ideas into practical digital products. My approach brings together user experience, thoughtful design, and engineering to create products that look polished, work reliably, and support real business needs.
+I build websites and applications for clients, with a focus on **digital transformation** that supports their business and everyday operations. I aim to turn their needs into practical products that simplify work, improve how information is managed, and help them serve their customers more effectively.
 
 I work with **TypeScript, JavaScript, React, and Node.js**, connecting frontend experiences with backend systems. This GitHub is where I share my development work, experiments, and ongoing learning.
 
@@ -152,13 +152,15 @@ Exploring Java and Spring while continuing to develop my full stack skills with 
 
 ---
 
-## What I Enjoy Building
+## What I Build for Clients
 
-I enjoy building websites and web applications that support **digital transformation** — turning manual tasks and scattered information into practical, easy-to-use digital tools.
+My priority is building **practical digital products that help clients run their businesses and get work done more effectively**. I focus on understanding how they work and where technology can make a useful difference.
 
-- **Web Development:** Turning ideas and designs into responsive websites and interactive applications.
-- **Digital Transformation:** Exploring how web-based tools can simplify workflows, organize information, and make everyday work easier.
-- **Learning Through Projects:** Improving my full stack skills by building solutions to real-world problems.
+- **Business Websites & Applications:** Products that help clients present their services, reach customers, and support online business activities.
+- **Digital Transformation:** Moving manual processes and scattered information into accessible systems that fit the way clients work.
+- **Workflow Tools & Automation:** Reducing repetitive tasks and making daily operations easier to manage.
+
+I aim to deliver products that clients can use in their everyday work, with clear value for their business.
 
 <br/>
 
