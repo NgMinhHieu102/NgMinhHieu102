@@ -33,7 +33,7 @@ I work with **TypeScript, JavaScript, React, and Node.js**, connecting frontend 
 
 <div align="center">
 
-> Understand the problem. Design with purpose. Build for real use.
+> Build what matters. Make everyday work easier.
 
 </div>
 
